@@ -9,7 +9,7 @@ object Prefs {
     fun get(ctx: Context): SharedPreferences = ctx.getSharedPreferences(FILE, Context.MODE_PRIVATE)
     fun apply(p: SharedPreferences, st: LiveState) {
         st.sceneId = p.getString(SCENE, SceneConfig.SCENE_IDS[0]) ?: SceneConfig.SCENE_IDS[0]
-        st.clockOn = p.getBoolean(CLOCK, true)
+        st.clockOn = p.getBoolean(CLOCK, false)
         st.soundOn = p.getBoolean(SOUND, true)
         st.parallaxStrength = p.getInt(PARALLAX, 70) / 100f
         st.effects = (p.getInt(EFFECTS, 80) / 100f).coerceAtLeast(0.05f)

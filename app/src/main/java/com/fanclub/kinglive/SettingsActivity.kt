@@ -19,7 +19,7 @@ class SettingsActivity : Activity() {
         fun label(s: String) = TextView(this).apply { text = s; textSize = 16f; setTextColor(-1); setPadding(0, (18 * dp).toInt(), 0, (4 * dp).toInt()) }
         col.addView(TextView(this).apply { text = getString(R.string.settings); textSize = 24f; setTextColor(0xFFE8B84A.toInt()) })
         col.addView(Switch(this).apply {
-            text = "Big clock behind subject"; textSize = 16f; setTextColor(-1); isChecked = p.getBoolean(Prefs.CLOCK, true)
+            text = "Show big clock behind subject (may overlap your phone's own clock)"; textSize = 16f; setTextColor(-1); isChecked = p.getBoolean(Prefs.CLOCK, false)
             setPadding(0, (18 * dp).toInt(), 0, 0)
             setOnCheckedChangeListener { _, v -> p.edit().putBoolean(Prefs.CLOCK, v).apply() }
         })

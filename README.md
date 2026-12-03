@@ -4,7 +4,7 @@ Fan-made **interactive live wallpapers** for Android, built for the KING fan clu
 Created by **[@Earnocintara](https://x.com/Earnocintara)**. Unofficial, non-commercial fan project.
 
 <p align="center">
-  <a href="https://github.com/faiz276/king/raw/main/download/KING-Live.apk"><img alt="Download APK" src="https://img.shields.io/badge/DOWNLOAD-APK%20v1.0.0-E8B84A?style=for-the-badge&logo=android&logoColor=black&labelColor=0B0B0F" height="56"></a>
+  <a href="https://github.com/faiz276/king/raw/main/download/KING-Live.apk"><img alt="Download APK" src="https://img.shields.io/badge/DOWNLOAD-APK%20v1.0.1-E8B84A?style=for-the-badge&logo=android&logoColor=black&labelColor=0B0B0F" height="56"></a>
   &nbsp;
   <a href="https://x.com/Earnocintara"><img alt="Follow on X" src="https://img.shields.io/badge/Follow-@Earnocintara-000000?style=for-the-badge&logo=x&logoColor=white" height="56"></a>
 </p>

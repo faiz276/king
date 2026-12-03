@@ -29,7 +29,7 @@ class LiveState {
     @Volatile var tiltX = 0f; @Volatile var tiltY = 0f          // smoothed, -1..1
     @Volatile var homeOffset = 0.5f                              // onOffsetsChanged xOffset
     @Volatile var battery = 1f; @Volatile var charging = false
-    @Volatile var clockOn = true
+    @Volatile var clockOn = false
     @Volatile var parallaxStrength = 0.7f                        // 0..1
     @Volatile var effects = 0.8f                                 // 0..1
     @Volatile var sceneId = SceneConfig.SCENE_IDS[0]
