@@ -9,7 +9,7 @@ import org.junit.Test
 
 class PackManagerTest {
     // Real catalog signed by the publisher key (seq 1, no packs).
-    private val signed = """{"payload": "eyJwYWNrcyI6W10sInNjaGVtYSI6MSwic2VxIjoxfQ==", "sig": "MEUCIAHRZX0ICBvxYzUhquLgtXGtuDPP1Cy5Vvdq1DMD69ckAiEA5zBJ/1NYVrgCRWlkSAle0uj1STmBTa78GNpC6iyEuBk="}"""
+    private val signed = """{"payload": "eyJwYWNrcyI6W10sInNjaGVtYSI6MSwic2VxIjoxMH0=", "sig": "MEUCIHJ0fOhrwSJ3tD/YcCB+JGfNkcvg3yUHDO67ek+2ZpYFAiEA+ItOtkbKTZLH3RQ/Uhmzjq+6JDeDtZJIsWfiVaUFy9o="}"""
 
     @Test fun acceptsSignedCatalog() {
         val p = PackManager.verifyCatalog(signed)
