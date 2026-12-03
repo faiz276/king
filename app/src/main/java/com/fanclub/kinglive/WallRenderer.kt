@@ -35,6 +35,7 @@ class LiveState {
     @Volatile var sceneId = SceneConfig.SCENE_IDS[0]
     @Volatile var introRequested = true
     @Volatile var soundOn = true
+    @Volatile var timeOverride = -1f                             // >= 0: fixed clock (debug frame capture)
     val touches = ConcurrentLinkedQueue<FloatArray>()             // screen px x,y
 }
 
@@ -73,7 +74,7 @@ class WallRenderer(private val ctx: Context, private val st: LiveState) : GLSurf
     private var introT0 = -99f; private var bulbBoostT0 = -99f; private var raysBoostT0 = -99f
     private var smX = 0f; private var smY = 0f; private var smHome = 0f
 
-    private fun now() = ((SystemClock.uptimeMillis() - startMs) / 1000.0 % 3600.0).toFloat()
+    private fun now() = if (st.timeOverride >= 0f) st.timeOverride else ((SystemClock.uptimeMillis() - startMs) / 1000.0 % 3600.0).toFloat()
 
     // ------------------------------------------------------------------ lifecycle
     override fun onSurfaceCreated(gl: GL10?, config: EGLConfig?) {

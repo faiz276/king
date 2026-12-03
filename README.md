@@ -13,20 +13,23 @@ Created by **[@Earnocintara](https://x.com/Earnocintara)**. Unofficial, non-comm
 
 ## Preview
 
+<p align="center"><sub>Real captures from the app: tap effects, unlock moments, flickering lights</sub></p>
+
 <p align="center">
+  <img src="docs/preview/bloodcrown.gif" width="180" alt="Blood Crown">
+  <img src="docs/preview/redcine.gif" width="180" alt="Red Cinema">
+  <img src="docs/preview/gunwalk.gif" width="180" alt="Gun Walk">
+</p>
+<p align="center">
+  <img src="docs/preview/kingchair.gif" width="180" alt="KING Chair">
+  <img src="docs/preview/redjacket.gif" width="180" alt="Red Jacket">
   <img src="docs/preview/mountain.gif" width="180" alt="Mountain">
+</p>
+<p align="center">
   <img src="docs/preview/card.gif" width="180" alt="Card">
   <img src="docs/preview/neon.gif" width="180" alt="Neon">
   <img src="docs/preview/jail.gif" width="180" alt="Jail">
 </p>
-<p align="center">
-  <img src="docs/preview/bloodcrown.jpg" width="140" alt="Blood Crown">
-  <img src="docs/preview/redcine.jpg" width="140" alt="Red Cinema">
-  <img src="docs/preview/gunwalk.jpg" width="140" alt="Gun Walk">
-  <img src="docs/preview/kingchair.jpg" width="140" alt="KING Chair">
-  <img src="docs/preview/redjacket.jpg" width="140" alt="Red Jacket">
-</p>
-<p align="center"><sub>Blood Crown · Red Cinema · Gun Walk · KING Chair · Red Jacket: blood drips, flickering city lights, gun rack + shells on unlock, neon lights that switch on one by one</sub></p>
 
 ## Features
 - Real live wallpapers (OpenGL ES 2), not videos: parallax that follows how you tilt the phone, effects that react to touch, battery and time of day.
