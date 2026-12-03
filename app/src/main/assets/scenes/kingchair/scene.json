@@ -1,0 +1,58 @@
+{
+ "id": "kingchair",
+ "name": "KING Chair",
+ "clock": {
+  "color": "#F0E6D6",
+  "alpha": 0.22,
+  "x": 0.5,
+  "y": 0.065,
+  "width": 0.26
+ },
+ "intro": {
+  "enabled": false
+ },
+ "aura": {
+  "color": "#C01818",
+  "strength": 0.25,
+  "pulseSpeed": 0.8
+ },
+ "grade": {
+  "tint": "#FFF0EA",
+  "contrast": 1.05,
+  "saturation": 1.0,
+  "vignette": 0.45,
+  "timeOfDayStrength": 0.2
+ },
+ "touch": {
+  "type": "glints",
+  "color": "#FF3030",
+  "count": 24,
+  "size": 1.0
+ },
+ "effects": [
+  {
+   "type": "lights",
+   "layer": "back",
+   "count": 1,
+   "speed": 1.0,
+   "size": 0.08,
+   "intensity": 1.0,
+   "depth": 0.01
+  },
+  {
+   "type": "smoke",
+   "layer": "back",
+   "color": "#300404",
+   "color2": "#701010",
+   "intensity": 0.45,
+   "speed": 0.4,
+   "scale": 2.0
+  }
+ ],
+ "parallax": {
+  "bg": 0.01,
+  "subject": 0.025,
+  "front": 0.04,
+  "zoom": 1.08
+ }
+}

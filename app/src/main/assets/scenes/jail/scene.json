@@ -1,0 +1,97 @@
+{
+  "id": "jail",
+  "name": "Jail",
+  "clock": {
+    "color": "#DDEEE0",
+    "alpha": 0.28,
+    "x": 0.4,
+    "y": 0.2,
+    "width": 0.4
+  },
+  "aura": {
+    "color": "#FF2A20",
+    "strength": 0.5,
+    "pulseSpeed": 1.2
+  },
+  "grade": {
+    "tint": "#F0F4EE",
+    "contrast": 1.12,
+    "saturation": 1.0,
+    "vignette": 0.65,
+    "timeOfDayStrength": 0.25
+  },
+  "touch": {
+    "type": "dust",
+    "color": "#D8FFE0",
+    "count": 50,
+    "size": 1.0
+  },
+  "effects": [
+    {
+      "type": "rays",
+      "layer": "back",
+      "color": "#5CFFA0",
+      "origin": [
+        0.72,
+        0.22
+      ],
+      "count": 7,
+      "speed": 0.25,
+      "angle": 1.95,
+      "spread": 0.28,
+      "intensity": 0.6
+    },
+    {
+      "type": "dust",
+      "layer": "back",
+      "color": "#D8FFE4",
+      "color2": "#9AE8B8",
+      "count": 70,
+      "speed": 0.5,
+      "size": 0.35,
+      "area": [
+        0.5,
+        0.26,
+        0.3,
+        0.25
+      ],
+      "intensity": 0.8
+    },
+    {
+      "type": "neon",
+      "layer": "back",
+      "color": "#FF1A10",
+      "color2": "#C00808",
+      "area": [
+        0,
+        0.25,
+        0.4,
+        0.5
+      ],
+      "speed": 0.5,
+      "spread": 0.0,
+      "intensity": 0.35
+    },
+    {
+      "type": "dust",
+      "layer": "front",
+      "color": "#E0FFE8",
+      "count": 20,
+      "speed": 0.4,
+      "size": 0.6,
+      "area": [
+        0.45,
+        0.3,
+        0.4,
+        0.3
+      ],
+      "intensity": 0.6
+    }
+  ],
+  "parallax": {
+    "bg": 0.01,
+    "subject": 0.025,
+    "front": 0.04,
+    "zoom": 1.08
+  }
+}

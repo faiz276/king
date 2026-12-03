@@ -1,0 +1,113 @@
+{
+  "id": "mountain",
+  "name": "Dar Nahi",
+  "clock": {
+    "color": "#F2F8FF",
+    "alpha": 0.34,
+    "x": 0.5,
+    "y": 0.35,
+    "width": 0.32
+  },
+  "title": {
+    "layer": "front",
+    "alpha": 0.9,
+    "introScale": 1.6,
+    "shake": 1.0,
+    "pivot": [
+      0.5,
+      0.165
+    ],
+    "glow": 0.25,
+    "glowColor": "#BFE4FF"
+  },
+  "aura": {
+    "color": "#DDF0FF",
+    "strength": 0.35,
+    "pulseSpeed": 0.6
+  },
+  "grade": {
+    "tint": "#F2F8FF",
+    "contrast": 1.06,
+    "saturation": 0.95,
+    "vignette": 0.45,
+    "timeOfDayStrength": 0.5
+  },
+  "touch": {
+    "type": "puff",
+    "color": "#F4FAFF",
+    "count": 50,
+    "size": 1.2
+  },
+  "intro": {
+    "duration": 1.6,
+    "flashColor": "#E8F4FF"
+  },
+  "effects": [
+    {
+      "type": "fog",
+      "layer": "back",
+      "color": "#C8D8E4",
+      "color2": "#FFFFFF",
+      "intensity": 0.55,
+      "speed": 0.9,
+      "scale": 1.8,
+      "area": [
+        0,
+        0.55,
+        1,
+        0.45
+      ]
+    },
+    {
+      "type": "snow",
+      "layer": "back",
+      "color": "#FFFFFF",
+      "count": 160,
+      "speed": 0.6,
+      "size": 0.35,
+      "wind": 0.35,
+      "intensity": 0.7
+    },
+    {
+      "type": "snow",
+      "layer": "front",
+      "color": "#FFFFFF",
+      "count": 90,
+      "speed": 1.0,
+      "size": 0.7,
+      "wind": 0.5,
+      "intensity": 0.85
+    },
+    {
+      "type": "snow",
+      "layer": "front",
+      "color": "#FFFFFF",
+      "count": 25,
+      "speed": 1.6,
+      "size": 1.4,
+      "wind": 0.7,
+      "intensity": 0.9
+    },
+    {
+      "type": "fog",
+      "layer": "front",
+      "color": "#DCE6EE",
+      "color2": "#FFFFFF",
+      "intensity": 0.4,
+      "speed": 1.2,
+      "scale": 1.4,
+      "area": [
+        0,
+        0.72,
+        1,
+        0.28
+      ]
+    }
+  ],
+  "parallax": {
+    "bg": 0.01,
+    "subject": 0.025,
+    "front": 0.04,
+    "zoom": 1.08
+  }
+}

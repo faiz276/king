@@ -1,0 +1,29 @@
+KING Live Source License 1.0
+
+Copyright (c) 2026 Earnocintara (https://x.com/Earnocintara)
+
+1. Code. Permission is granted, free of charge, to use, copy, modify and distribute the source code in
+   this repository, in source or compiled form, provided that ALL of the following conditions are met:
+
+   a. Credit must stay visible. Any app built from this code, or from a modified version of it, must keep
+      in its user interface, unchanged and reachable from the main screen:
+        - the creator credit "Earnocintara" with a working link to https://x.com/Earnocintara, and
+        - a working link to the original source: https://github.com/faiz276/king
+      Removing, hiding or replacing these credits ends your permission under this license.
+   b. This license text and the NOTICE file must be included with every copy or distribution.
+   c. Modified versions must not be presented as the official KING Live app, and must use a different
+      application ID.
+   d. No commercial use: you may not sell the app or this code, or put paid features or ads into it,
+      without written permission from the copyright holder.
+
+2. Artwork. The wallpaper images, sounds and scene packs (everything under app/src/main/assets/scenes/,
+   app/src/main/res/drawable*/ and any pack downloaded by the app) are NOT covered by section 1.
+   They are fan art, all rights reserved, and may only be used inside unmodified official builds.
+
+3. Fan project. KING Live is an unofficial, non-commercial fan project. It is not affiliated with,
+   endorsed by, or connected to the makers of the film KING or any actor or studio.
+
+4. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+   INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+   NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY
+   ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.

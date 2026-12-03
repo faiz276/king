@@ -1,0 +1,58 @@
+{
+ "id": "redjacket",
+ "name": "Red Jacket",
+ "clock": {
+  "color": "#FFD8D0",
+  "alpha": 0.28,
+  "x": 0.5,
+  "y": 0.12,
+  "width": 0.36
+ },
+ "intro": {
+  "enabled": false
+ },
+ "aura": {
+  "color": "#C01818",
+  "strength": 0.25,
+  "pulseSpeed": 0.8
+ },
+ "grade": {
+  "tint": "#FFF0EA",
+  "contrast": 1.05,
+  "saturation": 1.0,
+  "vignette": 0.45,
+  "timeOfDayStrength": 0.2
+ },
+ "touch": {
+  "type": "ripple",
+  "color": "#FF5040",
+  "count": 24,
+  "size": 1.0
+ },
+ "effects": [
+  {
+   "type": "lights",
+   "layer": "back",
+   "count": 0,
+   "speed": 0.9,
+   "size": 0.15,
+   "intensity": 1.0,
+   "depth": 0.01
+  },
+  {
+   "type": "dust",
+   "layer": "front",
+   "color": "#FF6050",
+   "count": 30,
+   "speed": 0.4,
+   "size": 0.5,
+   "intensity": 0.6
+  }
+ ],
+ "parallax": {
+  "bg": 0.01,
+  "subject": 0.025,
+  "front": 0.04,
+  "zoom": 1.08
+ }
+}

@@ -1,0 +1,113 @@
+{
+  "id": "card",
+  "name": "Card",
+  "clock": {
+    "color": "#E6EEF2",
+    "alpha": 0.3,
+    "x": 0.5,
+    "y": 0.11,
+    "width": 0.34
+  },
+  "aura": {
+    "color": "#D02030",
+    "strength": 0.35,
+    "pulseSpeed": 0.9
+  },
+  "grade": {
+    "tint": "#E8F0F6",
+    "contrast": 1.1,
+    "saturation": 0.9,
+    "vignette": 0.55,
+    "timeOfDayStrength": 0.3
+  },
+  "touch": {
+    "type": "glints_petals",
+    "color": "#C0141E",
+    "color2": "#FFFFFF",
+    "count": 30,
+    "size": 1.2
+  },
+  "effects": [
+    {
+      "type": "smoke",
+      "layer": "back",
+      "color": "#3A4248",
+      "color2": "#8C969C",
+      "intensity": 0.6,
+      "speed": 0.6,
+      "scale": 2.2
+    },
+    {
+      "type": "cards",
+      "layer": "back",
+      "count": 5,
+      "speed": 0.9,
+      "size": 0.8,
+      "intensity": 0.9
+    },
+    {
+      "type": "petals",
+      "layer": "back",
+      "color": "#9A0E16",
+      "color2": "#D02A30",
+      "count": 14,
+      "speed": 0.5,
+      "size": 1.4,
+      "wind": 0.15
+    },
+    {
+      "type": "cards",
+      "layer": "front",
+      "count": 5,
+      "speed": 1.0,
+      "size": 1.35,
+      "intensity": 1.0
+    },
+    {
+      "type": "petals",
+      "layer": "front",
+      "color": "#B0101A",
+      "color2": "#E03A40",
+      "count": 10,
+      "speed": 0.7,
+      "size": 2.0,
+      "wind": 0.2
+    },
+    {
+      "type": "embers",
+      "layer": "front",
+      "color": "#FF4A30",
+      "color2": "#FFA070",
+      "count": 25,
+      "speed": 0.9,
+      "size": 0.6,
+      "area": [
+        0,
+        0.3,
+        1,
+        0.7
+      ]
+    },
+    {
+      "type": "smoke",
+      "layer": "front",
+      "color": "#2A3036",
+      "color2": "#6A747A",
+      "intensity": 0.35,
+      "speed": 0.5,
+      "scale": 1.5,
+      "area": [
+        0,
+        0.75,
+        1,
+        0.25
+      ]
+    }
+  ],
+  "parallax": {
+    "bg": 0.01,
+    "subject": 0.025,
+    "front": 0.04,
+    "zoom": 1.08
+  }
+}
